@@ -1,0 +1,62 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.red {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  border-radius: 10px;
+
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.blue {
+  width: 600px;
+  height: 350px;
+  background-color: purple;
+  border-radius: 10px;
+
+  position: relative;
+
+  background: url("https://cdn.britannica.com/70/234870-050-D4D024BB/Orange-colored-cat-yawns-displaying-teeth.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.green {
+  width: 100px;
+  height: 100px;
+  background-color: green;
+  border-radius: 10px;
+
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+
+.overlap {
+  width: 300px;
+  height: 200px;
+  background-color: black;
+  position: absolute;
+  right: 20%;
+  top: 20%;
+  border-radius: 10px;
+  z-index: -1;
+}
+
+.leftOne {
+  width: 300px;
+  height: 150px;
+  background-color: greenyellow;
+  position: absolute;
+  top: 30%;
+  left: 20%;
+  border-radius: 10px;
+}
